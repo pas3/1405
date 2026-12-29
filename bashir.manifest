@@ -1,0 +1,23 @@
+CACHE MANIFEST
+# Bashir Electronic - cache revision 2026-12-29 - added firmware 14.05
+
+CACHE:
+bashir.css
+bashir.svg
+bashir.bin
+index.html
+bashir.html
+bashir/kernel.js
+bashir/main.js
+bashir/misc.js
+bashir/userland.js
+bashir/worker.js
+bashir/ps4/afterglow.js
+bashir/ps4/impl.js
+14.05/index.html
+14.05/main.js
+14.05/rpc_worker.js
+14.05/f.ttf
+
+NETWORK:
+*
